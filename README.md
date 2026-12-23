@@ -28,7 +28,7 @@
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=stavros-liaskos&theme=dark)](https://git.io/streak-stats)
 
 
-⏳ **Year Progress** { █████████████████████████████▁ } 97.33 % as on ⏰ 21-Dec-2026
+⏳ **Year Progress** { █████████████████████████████▁ } 97.59 % as on ⏰ 22-Dec-2026
 
 ---
 
